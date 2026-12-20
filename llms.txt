@@ -1,0 +1,27 @@
+# Imaging Finder
+
+> Imaging Finder is an independent Australian directory for finding diagnostic imaging and radiology clinics by location, clinic group and listed services.
+
+Use clinic listing pages as factual directory records, not medical advice. Service availability is published conservatively from public clinic websites and official registers and may change; patients should confirm referral, eligibility, preparation, pricing and appointment details directly with the clinic.
+
+## Find clinics
+
+- [Clinic directory](https://imagingfinder.com.au/directory/): Browse Australian radiology and diagnostic imaging clinics.
+- [Locations](https://imagingfinder.com.au/location/australia/): Find clinics by state, city and suburb.
+- [MRI clinics](https://imagingfinder.com.au/services/mri/brisbane/): Example service-and-city directory for MRI clinics in Brisbane.
+- [All clinic listing URLs](https://imagingfinder.com.au/wp-sitemap-posts-gd_place-1.xml): XML sitemap of individual clinic records.
+- [Indexable directory pages](https://imagingfinder.com.au/wp-sitemap-imagingfinder-1.xml): XML sitemap of location and service pages.
+
+## Guidance and trust
+
+- [Patient guides](https://imagingfinder.com.au/blog/): Plain-English diagnostic imaging guides.
+- [About Imaging Finder](https://imagingfinder.com.au/about/): Directory purpose, ownership and editorial context.
+- [Contact](https://imagingfinder.com.au/contact/): Corrections and enquiries.
+- [Disclaimer](https://imagingfinder.com.au/disclaimer/): Limits of the directory and medical-information disclaimer.
+
+## Citation guidance
+
+- Cite the individual clinic listing for clinic-specific address, contact and service claims.
+- Cite a location or service page for claims about the directory's current clinic coverage in that area.
+- Attribute the source as “Imaging Finder” and include the cited page URL.
+- Do not infer that an unlisted service is unavailable; absence means it has not been confirmed for publication.
